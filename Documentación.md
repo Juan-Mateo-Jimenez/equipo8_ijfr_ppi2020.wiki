@@ -1,7 +1,7 @@
 # C&M   
-_**Ventas de uniformes institucionales**_
+## Ventas de uniformes institucionales
 
-_**Introducción:**_
+###Introducción:
 
 
 Seguramente a usted como estudiante inemita se ha visto obligado a visitar la micro empresa de uniformes que tiene nuestro colegio, ya sea porque es un nuevo estudiante o porque se le cruzó la idea de renovar su uniforme. Esto podría parecer muy sencillo, de hecho lo es, aunque la atención de esta podría mejorar, puesto que cuando nos acercamos a comprar o renovar nuestro uniforme nos pasamos muchos minutos esperando a que la fila avance.
