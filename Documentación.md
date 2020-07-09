@@ -25,7 +25,7 @@ Ayudar a la micro empresa a dar una mejor atención a los estudiantes y acudient
 1. **·**         Crear una aplicación que permita a los estudiantes ver el stock disponible en el catálogo de los uniformes.
 1. **·**         Mantener actualizado el catálogo y el stock disponible para los estudiantes.
 
-_**Conclusiones:**_
+### Conclusiones:
 
 1. **·**         Este problema tiene un grado de importancia suficiente para dedicarle este proyecto.
 1. **·**         Este proyecto se diferencia de aplicaciones similares porque está dirigido únicamente los estudiantes del colegio y como mucho a algunos padres o             acudientes y esto es diferenciador de los otros que se enfocan toda la población.
