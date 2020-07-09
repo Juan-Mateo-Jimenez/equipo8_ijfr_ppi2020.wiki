@@ -12,12 +12,12 @@ Fuera de los aspectos ya mencionados, también es posible que los estudiantes va
 
 
 
-_**Objetivo General:**_
+### Objetivo General:
 
 
 Ayudar a la micro empresa a dar una mejor atención a los estudiantes y acudientes sistematizando la misma, para que las largas filas disminuyan de manera considerable y a su vez los tiempos de espera al comprar los uniformes escolares.
 
-_**Objetivos Específicos:**_
+### Objetivos Específicos:
 
 
 1. **·**         Disminuir las filas y los largos periodos de espera cuando adquirimos los uniformes escolares.
