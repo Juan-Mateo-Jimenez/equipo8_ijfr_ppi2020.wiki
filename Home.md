@@ -24,7 +24,7 @@ Es causado gracias a que se cuenta con muy poco espacio a la hora de brindar una
 
 ### Descripción de los interesados ❕
 
-![Descripción de interesado 1](https://media.discordapp.net/attachments/716891982043021372/728007495028572230/unknown.png)
+![Descripción de interesado 1](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/admins%20empresa.png?raw=true)
 
 
 ![descripción interesado 2](https://media.discordapp.net/attachments/716891982043021372/728008051466043492/unknown.png)
