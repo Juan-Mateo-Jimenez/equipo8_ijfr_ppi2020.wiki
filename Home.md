@@ -30,7 +30,7 @@ Es causado gracias a que se cuenta con muy poco espacio a la hora de brindar una
 ![descripción interesado 2](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/estudiantes.png?raw=true)
 
 
-![descripción interesado 3](https://media.discordapp.net/attachments/716891982043021372/728008333272940674/unknown.png)
+![descripción interesado 3](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/nem%20jose.png?raw=true)
 
 ### Visión del producto 👁
 
