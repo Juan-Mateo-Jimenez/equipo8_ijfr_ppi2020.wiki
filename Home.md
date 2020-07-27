@@ -9,7 +9,7 @@ C&M
 
 ### Diagrama espina de pescado 🐟
 
-![Diagrama espina de pescado](https://media.discordapp.net/attachments/716891982043021372/728004089501319229/unknown.png)
+![Diagrama espina de pescado](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/diagrama%20espina%20dee%20pescado.png?raw=true)
 
 ### Declaración de la situación del problema ⚠
 
