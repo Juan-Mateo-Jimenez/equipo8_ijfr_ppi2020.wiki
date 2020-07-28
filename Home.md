@@ -217,3 +217,5 @@ clasificarlos por vendedor, región y líneas de producto.
 
 ### Mapa historias de usuario 🗺
 
+![Mapa historias de usuario](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/mapa%20de%20historias%20de%20usuarios.png?raw=true)
+
