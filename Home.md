@@ -37,6 +37,10 @@ Es causado gracias a que se cuenta con muy poco espacio a la hora de brindar una
 La visión de nuestro producto en este caso dicho aplicativo web, será enfocarnos lo máximo posible para que su funcionalidad sea estable, con este método se verá una gran eficaz, puesto que las personas en la actualidad la gran mayoría posee un dispositivo con disponibilidad a Internet. Los apartados de nuestro producto serán muy sencillos de utilizar bastará con hacer un click en la casilla que desees, ya sea camiseta, pantaloneta etc. Nada más quedaría que fueses con el recibo que se te da a reclamar tu orden. 
 Dicha esta breve descripción, optaremos por ser los mejores en cuanto a nuestro trabajo para que los clientes estén lo más satisfecho posible.
 
+### Tablero de visión del producto 📋
+
+![Tablero de vision del producto](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/tablero_vision.png?raw=true)
+
 ### Validación de usuarios (Cuadrante 1) ✅
 
 ### 1. Nombre de usuario
