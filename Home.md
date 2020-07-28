@@ -142,3 +142,61 @@ Es importante pues permite optimizar el tiempo de los usuarios y además agiliza
 ### Cuál es el público objetivo del proyecto   (a quién le serviría) ?
 
 Este proyecto resulta útil para todos los usuarios pertenecientes a la comunidad del INEM que estén interesados en comprar los uniformes de la institución pues facilita el proceso de la compra.
+
+# Cuadrante 2
+
+### Historias de usuarios
+
+1. Como usuario, quiero registrarme en la tienda virtual, para poder comprar los
+productos que se manejan en dicha tienda.
+
+2. Como creador de la tienda virtual, quiero implementar un botón de filtros, para
+que los compradores busquen su producto con más facilidad.
+
+3. Como administrador de la tienda virtual, quiero tener una base de datos, para así
+poder ver cuál es la cantidad de ingresos que tiene la tienda virtual.
+
+4. Como comprador de la tienda virtual, quiero tener una garantía de mi producto,
+para así poder devolverlo el producto si sale defectuoso.
+
+5. Como gerente de la tienda virtual, quiero consultar los pedidos de venta, para
+clasificarlos por vendedor, región y líneas de producto.
+
+### Criterios de aceptación
+
+1. Como usuario, quiero registrarme en la tienda virtual, para poder comprar los productos que se manejan en dicha tienda.
+
+Criterio de aceptación: 
+
+- Verificar que el cliente cuente con un correo institucional.
+- Verificar que el cliente aun sea parte de la institución.
+
+2. Como creador de la tienda virtual, quiero implementar un botón de filtros, para que los compradores busquen su producto con más facilidad.
+
+Criterios de aceptación:
+
+- Verificar un correcto funcionamiento del sistema.
+- Ordenar comandos de manera que solo se busque lo que esté disponible.
+- No mostrar algo que no esté bajo las condiciones de las normas institucionales como gorras o accesorios de color distinto a los de la institución.
+
+3. Como administrador de la tienda virtual, quiero tener una base de datos, para así poder ver cuál es la cantidad de ingresos que tiene la tienda virtual.
+
+Criterios de aceptación:
+
+- Verificar que realmente si haya ingresos.
+- Llevar un contador el cual sume las ganancias.
+- Tener un balance general de lo que se consigue y en que se debe de invertir para evitar la quiebra.
+
+4. Como comprador de la tienda virtual, quiero tener una garantía de mi producto, para así poder devolverlo si sale defectuoso.
+
+Criterios de aceptación:
+
+- Tener evidencia de la compra del producto en dicha empresa (indicativo, factura, sello personal, registro de venta, etc).
+- Verificar si el producto fue entregado en buen estado de ser así no se realizará ninguna devolución.
+- Debe de haberse redactado el formulario que da la aprobación del usuario para confirmar que lo recibió en perfecto estado.
+
+5. Como gerente de la tienda virtual, quiero consultar los pedidos de venta, para clasificarlos por comprador, grado y tipo de producto.
+
+- Verificar si se tienen más de diez pedidos.
+- Verificar si los pedidos y citas están programados para una fecha cercana.
+- Verificar que las personas que realizaron el pedido tengan un buen historial en cuanto al uso del aplicativo en la empresa para saber qué tan fiable es meterlo dentro de una clasificación.
