@@ -32,10 +32,7 @@ Es causado gracias a que se cuenta con muy poco espacio a la hora de brindar una
 
 ![descripción interesado 3](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/nem%20jose.png?raw=true)
 
-### Visión del producto 👁
 
-La visión de nuestro producto en este caso dicho aplicativo web, será enfocarnos lo máximo posible para que su funcionalidad sea estable, con este método se verá una gran eficaz, puesto que las personas en la actualidad la gran mayoría posee un dispositivo con disponibilidad a Internet. Los apartados de nuestro producto serán muy sencillos de utilizar bastará con hacer un click en la casilla que desees, ya sea camiseta, pantaloneta etc. Nada más quedaría que fueses con el recibo que se te da a reclamar tu orden. 
-Dicha esta breve descripción, optaremos por ser los mejores en cuanto a nuestro trabajo para que los clientes estén lo más satisfecho posible.
 
 ### Tablero de visión del producto 📋
 
@@ -203,17 +200,6 @@ clasificarlos por vendedor, región y líneas de producto.
 - Verificar si los pedidos y citas están programados para una fecha cercana.
 - Verificar que las personas que realizaron el pedido tengan un buen historial en cuanto al uso del aplicativo en la empresa para saber qué tan fiable es meterlo dentro de una clasificación.
 
-### Documentar criterios de aceptación.
-
-**1.** Dado que el gerente de la microempresa quiera tener una clasificación de sus productos y pedidos cuando este ya cuente con varios de hechos y no quiera generar desorden entonces tendrá que manejar un calendario el cual se le será otorgado por el programa, pero con una versión la cual será programada automáticamente como cita para atención y entrega del producto.
-
-**2.** Dado el caso que alguien quiera tener una garantía de su producto adquirido deberá contar con algunas evidencias y criterios los cuales se otorgan antes y después de adquirir un producto como lo es: el registro de su cita y la comprobación de la entrega del pedido así también como la aprobación del mismo y confirmación de haber recibido el producto en buenas condiciones, esto se realizara para evitar que se cambie un uniforme nuevo por uno viejo para evitar el pago o tratar de robarle a nuestros proveedores y si el cliente no cuenta con estas condiciones no se le hará ninguna devolución ni intercambio.
-
-3.	Cuando el administrador quiera ver su proceso financiero para saber cuál ha sido la calidad de venta deberá contar con su programa de finanzas el cual le arrojara un diagrama que le permitirá ver las compras realizadas durante el mes y cuánto dinero estará destinado para adquirir nuevos productos en caso de ser necesario, esta información solo será visible para el proveedor ya que es de motivo personal y no tendrá nada que ver con lo que le interesa al cliente.
-
-**4.** Dado el caso que el vendedor quiera modificar su aplicativo para hacer más eficiente la búsqueda deberá estar identificado como único personal permitido para hacer modificaciones dentro de esta tienda virtual y deberá solo proporcionar información la cual este acorde con los criterios de búsqueda más solicitados en este aplicativo.
-
-**5.** Dado el caso que alguien se quiera registrar en este aplicativo para ver la información brindada deberá tener un correo que solo otorga la institución a los estudiantes el cual ya no será aceptado si en el historial del estudiante se confirma que ya culmino su ciclo escolar si la persona que se va a registrar cuenta con un correo institucional y se demuestra que aun reside en la institución su proceso de registro será como cualquier otro de lo contrario la persona no podrá hacer nada para acceder a este sitio.
 
 ### Mapa historias de usuario 🗺
 
