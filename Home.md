@@ -222,3 +222,8 @@ clasificarlos por vendedor, región y líneas de producto.
 ### Prototipo de baja fidelidad 📱
 
 https://marvelapp.com/prototype/245b0efg/screen/70633863
+
+### Validaciones de usuario (cuadrante 2) ✅
+
+### Diagrama de objetos UUOX 🔵
+
