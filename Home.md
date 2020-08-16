@@ -213,6 +213,8 @@ https://marvelapp.com/prototype/245b0efg/screen/70633863
 
 ![(3) validaciones de usuario](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/(3)%20validaciones%20de%20usuario%20-%20cuadrante%202.png?raw=true)
 
+![(2) validaciones de usuario](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/(2)%20validaciones%20de%20usuario%20-%20cuadrante%202.png?raw=true)
+
 ### Diagrama de objetos UUOX 🔵
 
 ![Diagrama de objetos UUOX](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/Diagrama%20OOUX.png?raw=true)
