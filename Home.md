@@ -147,17 +147,15 @@ Este proyecto resulta útil para todos los usuarios pertenecientes a la comunida
 **1.** Como usuario, quiero registrarme en la tienda virtual, para poder comprar los
 productos que se manejan en dicha tienda.
 
-**2.** Como creador de la tienda virtual, quiero implementar un botón de filtros, para
-que los compradores busquen su producto con más facilidad.
+**2.** Como usuario, quiero iniciar sesión después de registrarme para ingresar a la tienda virtual.
 
-**3.** Como administrador de la tienda virtual, quiero tener una base de datos, para así
-poder ver cuál es la cantidad de ingresos que tiene la tienda virtual.
+**3.** Como creador de la tienda virtual, quiero implementar menú de categorías, para
+que los compradores busquen su producto con más facilidad.
 
 **4.** Como comprador de la tienda virtual, quiero tener una garantía de mi producto,
 para así poder devolverlo el producto si sale defectuoso.
 
-**5.** Como gerente de la tienda virtual, quiero consultar los pedidos de venta, para
-clasificarlos por vendedor, región y líneas de producto.
+**5.** Como administrador de la base de datos quiero modificar el stock disponible en la tienda.
 
 ### Criterios de aceptación
 
@@ -168,21 +166,13 @@ clasificarlos por vendedor, región y líneas de producto.
 - Verificar que el cliente cuente con un correo institucional.
 - Verificar que el cliente aun sea parte de la institución.
 
-**2.** Como creador de la tienda virtual, quiero implementar un botón de filtros, para que los compradores busquen su producto con más facilidad.
+**2.** Como creador de la tienda virtual, quiero implementar un menú de categorías, para que los compradores busquen su producto con más facilidad.
 
 **Criterio de aceptación:**
 
 - Verificar un correcto funcionamiento del sistema.
 - Ordenar comandos de manera que solo se busque lo que esté disponible.
 - No mostrar algo que no esté bajo las condiciones de las normas institucionales como gorras o accesorios de color distinto a los de la institución.
-
-**3.** Como administrador de la tienda virtual, quiero tener una base de datos, para así poder ver cuál es la cantidad de ingresos que tiene la tienda virtual.
-
-**Criterio de aceptación:**
-
-- Verificar que realmente si haya ingresos.
-- Llevar un contador el cual sume las ganancias.
-- Tener un balance general de lo que se consigue y en que se debe de invertir para evitar la quiebra.
 
 **4.** Como comprador de la tienda virtual, quiero tener una garantía de mi producto, para así poder devolverlo si sale defectuoso.
 
