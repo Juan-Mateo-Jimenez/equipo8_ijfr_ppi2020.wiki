@@ -9,7 +9,7 @@ C&M
 
 ### Diagrama espina de pescado 🐟
 
-![Diagrama espina de pescado](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/diagrama%20espina%20dee%20pescado.png?raw=true)
+![Diagrama espina de pescado](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/Documentacion/diagrama%20espina%20dee%20pescado.png?raw=true)
 
 ### Declaración de la situación del problema ⚠
 
@@ -24,19 +24,19 @@ Es causado gracias a que se cuenta con muy poco espacio a la hora de brindar una
 
 ### Descripción de los interesados ❕
 
-![Descripción de interesado 1](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/admins%20empresa.png?raw=true)
+![Descripción de interesado 1](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/Documentacion/admins%20empresa.png?raw=true)
 
 
-![descripción interesado 2](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/estudiantes.png?raw=true)
+![descripción interesado 2](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/Documentacion/estudiantes.png?raw=true)
 
 
-![descripción interesado 3](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/nem%20jose.png?raw=true)
+![descripción interesado 3](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/Documentacion/nem%20jose.png?raw=true)
 
 
 
 ### Tablero de visión del producto 📋
 
-![Tablero de vision del producto](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/tablero_vision.png?raw=true)
+![Tablero de vision del producto](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/Documentacion/tablero_vision.png?raw=true)
 
 ### Validación de usuarios (Cuadrante 1) ✅
 
@@ -193,7 +193,7 @@ para así poder devolverlo el producto si sale defectuoso.
 
 ### Mapa historias de usuario 🗺
 
-![Mapa historias de usuario](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/mapa%20de%20historias%20de%20usuarios.png?raw=true)
+![Mapa historias de usuario](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/Documentacion/mapa%20de%20historias%20de%20usuarios.png?raw=true)
 
 ### Prototipo de baja fidelidad 📱
 
