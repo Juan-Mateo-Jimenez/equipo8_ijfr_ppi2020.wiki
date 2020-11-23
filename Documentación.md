@@ -208,3 +208,6 @@ https://marvelapp.com/prototype/245b0efg/screen/70633863
 ### Diagrama de objetos UUOX 🔵
 
 ![Diagrama de objetos UUOX](https://github.com/Juan-Mateo-Jimenez/equipo8_ijfr_ppi2020/blob/master/Documentacion/Diagrama%20OOUX.png?raw=true)
+
+### Modelo lógico de la base de datos (diagrama relacional)
+
